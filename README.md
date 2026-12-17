@@ -3,7 +3,7 @@
 App web para el iPhone: calorías y macros (búsqueda por nombre, código de barras y foto), peso, objetivos, recetas, asistente y recordatorios.
 
 ## Qué va a GitHub (raíz del repositorio)
-`index.html`, `config.js`, `alimentos.json`, `manifest.webmanifest`, `sw.js`, `icon-192.png`, `icon-512.png`.
+`index.html`, `config.js`, `alimentos.json`, `manifest.webmanifest`, `sw.js`, `icon-192.png`, `icon-512.png`, `pet0.png` a `pet4.png` (la mascota).
 Lo de `NO-subir-a-GitHub/` va en Supabase.
 
 ## Configuración en Supabase (una sola vez)
